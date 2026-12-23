@@ -1,0 +1,13 @@
+{
+  "name": "campus-tracker-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.0.0" },
+  "scripts": {
+    "build": "node build.mjs",
+    "deploy": "node publish.mjs",
+    "dev": "wrangler d1 migrations apply DB --local && wrangler dev"
+  },
+  "devDependencies": { "wrangler": "^4.60.0" }
+}
