@@ -1,0 +1,40 @@
+# Local application data and backups
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+backups/
+recovered-*/
+*.csv
+!sample.csv
+*.ics
+*.zip
+
+# Credentials and local settings
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Cloudflare and Node
+node_modules/
+.wrangler/
+cloudflare-demo/build/
+
+# Editor and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

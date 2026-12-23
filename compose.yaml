@@ -1,0 +1,11 @@
+name: campus-placement-tracker
+services:
+  tracker:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - placements:/data
+
+volumes:
+  placements:

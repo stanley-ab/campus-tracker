@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Placement Desk</title><script src="/theme.js"></script><link rel="stylesheet" href="/style.css"><script defer src="/planning.js"></script><script defer src="/season-ui.js"></script><script defer src="/app.js"></script><script defer src="/planner-ui.js"></script></head>
+<body><header><div class="brand"><span class="mark" aria-hidden="true">P</span>Placement Desk</div><div class="header-tools">
+<label class="theme-picker" for="theme-choice">Theme
+  <select id="theme-choice"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select>
+</label><div id="account"></div></div></header>
+<main><p id="notice" role="alert"></p><div id="page"></div></main>
+<dialog aria-labelledby="title"><form id="form"><h2 id="title"></h2><div id="fields"></div><p id="error" role="alert"></p><div id="result" aria-live="polite"></div><footer><button type="button" id="cancel">Close</button><button type="button" id="preview" hidden>Preview impact</button><button type="submit" id="save">Save</button></footer></form></dialog></body></html>

@@ -1,0 +1,30 @@
+name: campus-placement-pilot
+services:
+  tracker:
+    build:
+      context: .
+      target: pilot
+    environment:
+      PLACEMENT_PILOT: "1"
+      PLACEMENT_DATA_DIR: /data/${PILOT_DATA_SUBDIR:-live}
+    volumes:
+      - placements:/data
+    restart: unless-stopped
+  gateway:
+    image: caddy:2-alpine
+    environment:
+      PILOT_DOMAIN: ${PILOT_DOMAIN:?Set PILOT_DOMAIN to your campus hostname}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - certificates:/data
+      - caddy_config:/config
+    depends_on:
+      - tracker
+    restart: unless-stopped
+volumes:
+  placements:
+  certificates:
+  caddy_config:
